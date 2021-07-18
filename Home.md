@@ -4,11 +4,15 @@
 
 ### User defined runtime attributes
 
-1. Prefix all stringKeys that are referred from some constant file with `key`
-2. General attribute naming convention `itemItemProperty`
+1. Prefix all attribute names that are referred from some constant file with `key`
+2. Prefix all localization attributes with `localized`
+
    - Ex:
-     - 'backgroundColor' for UINavigationBar.backgroundColor
-     - 'titleImage' for UINavigationItem.titleImage
+     - 'keyLocalizedTitle' for UITabBarItem.title
+
+3. General attribute naming convention `propertyItem`
+   - Ex:
+     - 'keyColorBackground' for UINavigationBar.backgroundColor
 
 ## Development planning
 
